@@ -36,7 +36,6 @@
         "drupal/dashboard": "^2.2",
         "drupal/drupal_association_extras": "@alpha",
         "drupal/drupal_cms_helper": "^2.2.10",
-        "drupal/drupal_cms_installer": "^2",
         "drupal/drupical": "^1",
         "drupal/easy_breadcrumb": "^2.0.9",
         "drupal/easy_email": "^4",
